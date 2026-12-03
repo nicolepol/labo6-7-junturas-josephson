@@ -7,6 +7,7 @@ Laboratorio 6/7, Lic. en Física (UBA).
 
 - `programar/`: notebooks de simulación y análisis, y clases de control del
   instrumental (`class_spectrum_analyzer.py`, `class_signal_generator.py`).
+- `mediciones_lazo_nb/`: mediciones y simulaciones con el lazo de Nb (ambiente + crio), ver su README.
 - `barridos/1` a `barridos/8`: datos crudos de los barridos en frecuencia
   (generador + analizador de espectro Keysight N9021B), agrupados por día de
   medición. Cada `.csv` es una traza completa para una frecuencia de prueba
